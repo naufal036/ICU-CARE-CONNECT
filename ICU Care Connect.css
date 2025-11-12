@@ -1,0 +1,84 @@
+body{  
+    background-image:url(https://tse4.mm.bing.net/th/id/OIP.U9B8hEFF0W239QESkoS8wAHaEo?cb=ucfimgc2&rs=1&pid=ImgDetMain&o=7&rm=3);
+    background-size: cover;
+    background-repeat: repeat;
+}
+
+.foto{
+    border-radius: 75px;
+    width: 150px;
+    height: 150px;
+}
+
+.nav-button{
+    border-radius: 25px;
+    padding: 10px ;
+    border-radius: 10px;
+    margin: 5px;
+    background: greenyellow;
+}
+
+.nav-button:hover{
+    background-color:paleturquoise;
+    cursor: pointer;
+}
+
+div{
+    padding: 5px;
+}
+
+/*beranda caring*/
+
+.kutipan{
+    animation: slideDown 1s ease-out forwards;
+}
+
+.back{
+    background: yellow;
+    cursor: pointer;
+    border-radius: 20px;
+    padding: 5px ;
+    margin: 5px;
+}
+
+.back :hover{
+    background: yellowgreen;
+}
+
+/*edukasi*/
+
+td{
+    text-align: center;
+}
+
+.klik{
+    background: whitesmoke;
+    cursor: pointer;
+    border-radius: 5px;
+    padding: 5px;
+    margin: 5px;
+}
+
+.klik:hover{
+    background: gray;
+}
+
+.submit{
+    background: whitesmoke;
+    cursor: pointer;
+    border-radius: 5px;
+}
+.submit:hover{
+    background: gray;
+}
+
+@keyframes slideDown {
+    0% {
+        opacity: 0;
+        transform: translateY(-40px);
+    }
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
